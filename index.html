@@ -35,6 +35,8 @@
         --serif: 'Source Serif Pro', 'Georgia', 'Hiragino Mincho ProN', 'Hiragino Sans GB', 'Microsoft YaHei', serif;
         --sans: 'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
         --mono: 'JetBrains Mono', 'SF Mono', 'Menlo', 'Consolas', monospace;
+        --fs-pub-use: 0.875rem;
+        --lh-pub-use: 1.5;
       }
 
       html[data-theme="dark"] {
@@ -745,6 +747,68 @@
       }
       .pub-links a:hover .github-stats, .pub-links a:hover .hf-stats { color: var(--accent); }
 
+      /* Keep the figure aligned with the citation when the model list opens. */
+      .pub-use {
+        grid-column: 2;
+        margin-top: 0.75rem;
+        padding-inline-start: 0.75rem;
+        border-inline-start: 0.125rem solid var(--pub-journal-line);
+        font: var(--fs-pub-use)/var(--lh-pub-use) var(--sans);
+        color: var(--text-secondary);
+      }
+      .pub-use a, .pub-use strong {
+        color: var(--accent-2);
+        font-weight: 600;
+      }
+      .pub-use a { border: 0; }
+      .pub-use a:hover, .pub-use a:focus-visible {
+        text-decoration: underline;
+        text-underline-offset: 0.18em;
+      }
+      .pub-use summary {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.25rem 1rem;
+        cursor: pointer;
+        list-style: none;
+      }
+      .pub-use summary::-webkit-details-marker { display: none; }
+      .pub-use :focus-visible {
+        outline: 0.125rem solid var(--accent-2);
+        outline-offset: 0.1875rem;
+      }
+      .pub-use-toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5em;
+        padding-inline-end: 0.25em;
+        white-space: nowrap;
+        color: var(--accent-2);
+        font-weight: 600;
+      }
+      .pub-use-toggle::after {
+        content: "";
+        width: 0.42em;
+        height: 0.42em;
+        border: solid currentColor;
+        border-width: 0 0.1em 0.1em 0;
+        transform: translateY(-0.1em) rotate(45deg);
+      }
+      .pub-use[open] .pub-use-toggle::after { transform: translateY(0.1em) rotate(225deg); }
+      .pub-use summary:hover .pub-use-toggle { color: var(--accent); }
+      .pub-use dl {
+        display: grid;
+        grid-template-columns: max-content 1fr;
+        gap: 0.5rem 1.25rem;
+        margin-top: 0.625rem;
+        padding-top: 0.625rem;
+        border-top: thin solid var(--border);
+      }
+      .pub-use dt { font-weight: 600; }
+      .pub-use dd { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
+      .pub-use dd a { border-bottom: thin solid var(--border); }
+
       /* ——————————————————————— Education ——————————————————————— */
 
       .education-item {
@@ -912,7 +976,14 @@
 
       /* ——————————————————————— Responsive ——————————————————————— */
 
+      @media (max-width: 62rem) {
+        .back-to-top { right: 0.125rem; }
+      }
       @media (max-width: 48rem) {
+        .back-to-top {
+          width: 2rem;
+          height: 2rem;
+        }
         .pub-item {
           grid-template-columns: 32% minmax(0, 1fr);
           column-gap: 0.875rem;
@@ -921,7 +992,7 @@
         .pub-details { display: contents; }
         .pub-figure { padding: 0.2rem; }
         .pub-figure img { max-height: 8rem; }
-        .pub-authors, .pub-venue, .pub-links { grid-column: 1 / -1; }
+        .pub-authors, .pub-venue, .pub-links, .pub-use { grid-column: 1 / -1; }
         .pub-authors { margin-top: 0.375rem; }
       }
 
@@ -952,6 +1023,9 @@
       }
 
       @media (max-width: 38rem) {
+        .pub-use summary { flex-wrap: wrap; }
+        .pub-use dl { column-gap: 0.75rem; }
+        .pub-use dd { row-gap: 0.5rem; }
         html { scroll-padding-top: 5rem; }
         .nav-links { max-width: 16rem; margin: 0 auto; column-gap: 1rem; }
       }
@@ -1095,7 +1169,7 @@
                   </div>
                 </li>
 
-                <li class="pub-item" data-cats="ai4ai">
+                <li class="pub-item" id="nl2repo-pro" data-cats="ai4ai" data-selected>
                   <a class="pub-figure" href="images/papers/nl2repo-pro.webp" target="_blank" title="Enlarge figure">
                     <img loading="lazy" decoding="async" src="images/papers/thumbs/nl2repo-pro.webp" width="480" height="246" alt="From a library specification to feature-level grading in NL2Repo-Pro">
                   </a>
@@ -1112,6 +1186,21 @@
                       <a href="https://huggingface.co/datasets/Tokenwave-AI/NL2Repo-Pro" target="_blank"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
+                  <details class="pub-use">
+                    <summary>
+                      <span>Evaluations by <strong>MiniMax</strong></span>
+                      <span class="pub-use-toggle">Reports</span>
+                    </summary>
+                    <dl>
+                      <dt>TokenWave</dt>
+                      <dd><a href="https://huggingface.co/datasets/Tokenwave-AI/NL2Repo-Pro#results" target="_blank" rel="noopener">NL2Repo-Pro results</a></dd>
+                      <dt>MiniMax</dt>
+                      <dd>
+                        <a href="https://arxiv.org/pdf/2612.11484#page=55" target="_blank" rel="noopener">MiniMax-M4 Technical Report</a>
+                        <a href="https://arxiv.org/pdf/2612.11484#page=76" target="_blank" rel="noopener">Score attribution</a>
+                      </dd>
+                    </dl>
+                  </details>
                 </li>
 
                 <li class="pub-item" data-cats="ai4ai">
@@ -1492,7 +1581,7 @@
                   </div>
                 </li>
 
-                <li class="pub-item" data-cats="">
+                <li class="pub-item" id="pin" data-cats="">
                   <a class="pub-figure" href="images/papers/pin.webp" target="_blank" title="Enlarge figure">
                     <img loading="lazy" decoding="async" src="images/papers/thumbs/pin.webp" width="480" height="271" alt="Comparison of paired and interleaved multimodal documents">
                   </a>
@@ -1508,6 +1597,23 @@
                       <a href="https://huggingface.co/datasets/m-a-p/PIN-200M" target="_blank"><i class="fas fa-database"></i> Dataset (200M) <span class="hf-stats" data-dataset="m-a-p/PIN-200M"><i class="fas fa-download"></i> ...</span></a>
                     </div>
                   </div>
+                  <details class="pub-use">
+                    <summary>
+                      <span>Model training by <strong>Baichuan, OPPO, and Kling</strong></span>
+                      <span class="pub-use-toggle">Reports</span>
+                    </summary>
+                    <dl>
+                      <dt>Baichuan</dt>
+                      <dd>
+                        <a href="https://arxiv.org/pdf/2410.08565#page=3" target="_blank" rel="noopener">Baichuan-Omni</a>
+                        <a href="https://arxiv.org/pdf/2501.15368#page=4" target="_blank" rel="noopener">Baichuan-Omni 1.5</a>
+                      </dd>
+                      <dt>OPPO</dt>
+                      <dd><a href="https://arxiv.org/pdf/2510.11496#page=9" target="_blank" rel="noopener">AndesVL</a></dd>
+                      <dt>Kling</dt>
+                      <dd><a href="https://arxiv.org/pdf/2504.10068#page=16" target="_blank" rel="noopener">Mavors</a></dd>
+                    </dl>
+                  </details>
                 </li>
 
                 <li class="pub-item" data-cats="">
@@ -1548,7 +1654,7 @@
                   </div>
                 </li>
 
-                <li class="pub-item" data-cats="ai4ai">
+                <li class="pub-item" id="harbor-index" data-cats="ai4ai" data-selected>
                   <a class="pub-figure" href="images/papers/harbor-index.webp" target="_blank" title="Enlarge figure">
                     <img loading="lazy" decoding="async" src="images/papers/thumbs/harbor-index.webp" width="480" height="330" alt="Harbor adapters connecting benchmarks to agents and models">
                   </a>
@@ -1562,6 +1668,16 @@
                       <a href="https://arxiv.org/pdf/2609.04298" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
                     </div>
                   </div>
+                  <details class="pub-use">
+                    <summary>
+                      <span>Failure analysis by <strong>Scale AI</strong></span>
+                      <span class="pub-use-toggle">Reports</span>
+                    </summary>
+                    <dl>
+                      <dt>Scale AI</dt>
+                      <dd><a href="https://arxiv.org/pdf/2609.13463#page=6" target="_blank" rel="noopener">MegaRCA-Mix (50 failed agent runs)</a></dd>
+                    </dl>
+                  </details>
                 </li>
 
                 <li class="pub-item" data-cats="">
@@ -1863,7 +1979,7 @@
                   </div>
                 </li>
 
-                <li class="pub-item" data-cats="">
+                <li class="pub-item" id="mmlu-prox" data-cats="" data-selected>
                   <a class="pub-figure" href="images/papers/mmlu-prox.webp" target="_blank" title="Enlarge figure">
                     <img loading="lazy" decoding="async" src="images/papers/thumbs/mmlu-prox.webp" width="480" height="286" alt="Translation and verification of MMLU-ProX benchmark questions">
                   </a>
@@ -1880,6 +1996,53 @@
                       <a href="https://mmluprox.github.io/" target="_blank"><i class="fas fa-globe"></i> Project</a>
                     </div>
                   </div>
+                  <details class="pub-use">
+                    <summary>
+                      <span>Evaluations by <strong>Google, Meta, NVIDIA, Alibaba, Tencent, Huawei, Rakuten, and LLM-jp</strong></span>
+                      <span class="pub-use-toggle">Reports</span>
+                    </summary>
+                    <dl>
+                      <dt>Google</dt>
+                      <dd><a href="https://gemma.ai/models/gemma-3n/model-card/#multilingual" target="_blank" rel="noopener">Gemma 3n</a></dd>
+                      <dt>Meta</dt>
+                      <dd><a href="https://arxiv.org/pdf/2610.24628#page=40" target="_blank" rel="noopener">Muse Glimmer 30B</a></dd>
+                      <dt>NVIDIA</dt>
+                      <dd>
+                        <a href="https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Nano-Technical-Report.pdf#page=22" target="_blank" rel="noopener">Nemotron 3 Nano</a>
+                        <a href="https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Super-Technical-Report.pdf#page=31" target="_blank" rel="noopener">Nemotron 3 Super</a>
+                        <a href="https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Ultra-Technical-Report.pdf#page=42" target="_blank" rel="noopener">Nemotron 3 Ultra</a>
+                        <a href="https://research.nvidia.com/labs/nemotron/files/Nemotron-Cascade-2.pdf#page=5" target="_blank" rel="noopener">Nemotron-Cascade 2</a>
+                        <a href="https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3.5-Super-and-Lightning-Technical-Report.pdf#page=23" target="_blank" rel="noopener">Nemotron 3.5 Super</a>
+                      </dd>
+                      <dt>Alibaba</dt>
+                      <dd>
+                        <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507" target="_blank" rel="noopener">Qwen3-2507</a>
+                        <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking" target="_blank" rel="noopener">Qwen3-Next</a>
+                        <a href="https://arxiv.org/pdf/2511.21631#page=21" target="_blank" rel="noopener">Qwen3-VL</a>
+                        <a href="https://huggingface.co/Qwen/Qwen3.5-397B-A17B" target="_blank" rel="noopener">Qwen3.5</a>
+                        <a href="https://qwen.ai/blog?id=qwen3.6" target="_blank" rel="noopener">Qwen3.6-Plus</a>
+                        <a href="https://qwen.ai/blog?id=qwen3.7" target="_blank" rel="noopener">Qwen3.7-Max</a>
+                        <a href="https://qwen.ai/blog?id=qwen3.7-plus" target="_blank" rel="noopener">Qwen3.7-Plus</a>
+                        <a href="https://arxiv.org/pdf/2604.25578#page=22" target="_blank" rel="noopener">Marco-MoE</a>
+                      </dd>
+                      <dt>Tencent</dt>
+                      <dd><a href="https://arxiv.org/pdf/2512.24618#page=24" target="_blank" rel="noopener">Youtu-LLM</a></dd>
+                      <dt>Huawei</dt>
+                      <dd>
+                        <a href="https://huggingface.co/openpangu/openPangu-R-7B-2512/blob/main/README_EN.md" target="_blank" rel="noopener">openPangu-R-7B</a>
+                        <a href="https://huggingface.co/openpangu/openPangu-R-72B-2512/blob/main/README_EN.md" target="_blank" rel="noopener">openPangu-R-72B</a>
+                      </dd>
+                      <dt>Rakuten</dt>
+                      <dd><a href="https://huggingface.co/Rakuten/RakutenAI-3.0" target="_blank" rel="noopener">RakutenAI-3.0</a></dd>
+                      <dt>LLM-jp</dt>
+                      <dd>
+                        <a href="https://huggingface.co/llm-jp/llm-jp-4.1-8b-thinking#swallow-evaluation-instruct" target="_blank" rel="noopener">LLM-jp-4.1 8B</a>
+                        <a href="https://huggingface.co/llm-jp/llm-jp-4.1-32b-a3b-thinking#swallow-evaluation-instruct" target="_blank" rel="noopener">LLM-jp-4.1 32B-A3B</a>
+                        <a href="https://huggingface.co/llm-jp/llm-jp-4.1-33b-thinking#swallow-evaluation-instruct" target="_blank" rel="noopener">LLM-jp-4.1 33B</a>
+                        <a href="https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-1/" target="_blank" rel="noopener" lang="en" hreflang="ja">4 vs. 4.1 (Japanese)</a>
+                      </dd>
+                    </dl>
+                  </details>
                 </li>
 
                 <li class="pub-item" data-cats="">
