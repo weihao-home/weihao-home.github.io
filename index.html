@@ -746,6 +746,20 @@
         white-space: nowrap;
       }
       .pub-links a:hover .github-stats, .pub-links a:hover .hf-stats { color: var(--accent); }
+      .hf-stats { position: relative; }
+      .pub-links a:is(:hover, :focus-visible) .hf-stats[data-monthly]::after {
+        content: attr(data-monthly);
+        position: absolute;
+        right: 0;
+        bottom: calc(100% + 0.3rem);
+        z-index: 1;
+        padding: 0.2rem 0.5rem;
+        border: thin solid var(--border);
+        border-radius: 0.3rem;
+        background: var(--bg);
+        color: var(--text-primary);
+        pointer-events: none;
+      }
 
       /* Keep the figure aligned with the citation when the model list opens. */
       .pub-use {
@@ -1231,6 +1245,9 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2611.20218" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://tokenwave-ai.github.io/swe-cowork-page/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+                      <a href="https://github.com/TokenWave-AI/swe-cowork-bench" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/Tokenwave-AI/swe-cowork" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
                 </li>
@@ -1247,6 +1264,9 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2610.18845" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://yokoya-lab-utokyo.github.io/RSI4EO/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+                      <a href="https://github.com/Yokoya-Lab-UTokyo/RSI4EO" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/UTokyo-Yokoya-Lab/RSI4EO" target="_blank" rel="noopener"><i class="fas fa-cube"></i> Models</a>
                     </div>
                   </div>
                 </li>
@@ -1263,6 +1283,10 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2609.39903" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://discoailab.github.io/osworld-science-page/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+                      <a href="https://github.com/DiscoAILab/OSWorld-Science" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/SciAILab/OSWorld-Science-data" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset (v1)</a>
+                      <a href="https://huggingface.co/datasets/SciAILab/osworld-science-v2" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset (v2)</a>
                     </div>
                   </div>
                 </li>
@@ -1279,6 +1303,8 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2610.04074" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/jiarui-liu/IdeaScientist" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/Jerry999/SvalbardIdeaVault" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
                 </li>
@@ -1295,6 +1321,8 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2609.32776" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/JoeZhao527/A-B-D" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/A-B-D" target="_blank" rel="noopener"><i class="fas fa-database"></i> Datasets</a>
                     </div>
                   </div>
                 </li>
@@ -1312,6 +1340,7 @@
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2609.14257" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
                       <a href="https://github.com/TianhaoMa5/DenMark" target="_blank"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://github.com/TianhaoMa5/DenMark/releases/tag/v0.2.0" target="_blank" rel="noopener"><i class="fas fa-cube"></i> Model</a>
                     </div>
                   </div>
                 </li>
@@ -1328,6 +1357,7 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2607.25933" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/ruiyang-medinfo/ClinMM" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
                     </div>
                   </div>
                 </li>
@@ -1344,6 +1374,9 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2607.22746" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://chrx97.com/challenge.html" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+                      <a href="https://github.com/ChenHongruixuan/BRIGHT/tree/master/cvprw26" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/Kullervo/BRIGHT" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
                 </li>
@@ -1360,6 +1393,8 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2607.00491" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://leo-yuu.github.io/MindEdit-Bench-Project-Page/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+                      <a href="https://huggingface.co/datasets/ZODAOfficial/MindEdit-Bench" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
                 </li>
@@ -1376,6 +1411,8 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2606.15345" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/paddler2022/XBCP" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/UTokyo-Yokoya-Lab/XBCP" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
                 </li>
@@ -1408,6 +1445,9 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2606.05104" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://www.2077ai.com/dataset-pages/kina-homepage.html" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+                      <a href="https://github.com/2077AI/KINA" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/2077AIDataFoundation/KINA" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
                 </li>
@@ -1424,6 +1464,8 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2605.16865" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/jiarui-liu/MixSD" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/Jerry999/MixSD" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
                 </li>
@@ -1440,7 +1482,7 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://chrx97.com/Files/EO4DisasterMapping.pdf" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
-                      <a href="https://github.com/ChenHongruixuan/AnyDisasterMapping" target="_blank"><i class="fab fa-github"></i> Code <span class="github-stats" data-repo="ChenHongruixuan/AnyDisasterMapping">★ ...</span></a>
+                      <a href="https://github.com/ChenHongruixuan/AnyDisasterMapping" target="_blank"><i class="fab fa-github"></i> Code</a>
                     </div>
                   </div>
                 </li>
@@ -1457,6 +1499,7 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2605.06226" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/HelloWorldLTY/hygieia" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
                     </div>
                   </div>
                 </li>
@@ -1473,6 +1516,8 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2604.24698" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://algoroxyolo.github.io/projects/chameleon-limit/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+                      <a href="https://github.com/Algoroxyolo/PersonaCollapse" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
                     </div>
                   </div>
                 </li>
@@ -1489,6 +1534,7 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2604.06409" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://ningshan-gif.github.io/project/say-something-else" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
                     </div>
                   </div>
                 </li>
@@ -1572,8 +1618,9 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2508.04026" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
-                      <a href="https://huggingface.co/datasets/2077AIDataFoundation/VeriGUI" target="_blank"><i class="fas fa-database"></i> Dataset <span class="hf-stats" data-dataset="2077AIDataFoundation/VeriGUI"><i class="fas fa-download"></i> ...</span></a>
-                      <a href="https://github.com/VeriGUI-Team/VeriGUI" target="_blank"><i class="fab fa-github"></i> Code <span class="github-stats" data-repo="VeriGUI-Team/VeriGUI">★ ...</span></a>
+                      <a href="https://github.com/VeriGUI-Team/VeriWeb" target="_blank"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/2077AIDataFoundation/VeriWeb" target="_blank"><i class="fas fa-database"></i> Dataset</a>
+                      <a href="https://verigui.2077ai.org/" target="_blank" rel="noopener"><i class="fas fa-display"></i> Viewer</a>
                     </div>
                   </div>
                 </li>
@@ -1590,8 +1637,9 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2406.13923" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
-                      <a href="https://huggingface.co/datasets/m-a-p/PIN-14M" target="_blank"><i class="fas fa-database"></i> Dataset (14M) <span class="hf-stats" data-dataset="m-a-p/PIN-14M"><i class="fas fa-download"></i> ...</span></a>
-                      <a href="https://huggingface.co/datasets/m-a-p/PIN-200M" target="_blank"><i class="fas fa-database"></i> Dataset (200M) <span class="hf-stats" data-dataset="m-a-p/PIN-200M"><i class="fas fa-download"></i> ...</span></a>
+                      <a href="https://wangjunjie-ai.github.io/publication/2024-06-20-pin" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+                      <a href="https://huggingface.co/datasets/m-a-p/PIN-14M" target="_blank"><i class="fas fa-database"></i> Dataset (14M)</a>
+                      <a href="https://huggingface.co/datasets/m-a-p/PIN-200M" target="_blank"><i class="fas fa-database"></i> Dataset (200M)</a>
                     </div>
                   </div>
                   <details class="pub-use">
@@ -1626,7 +1674,9 @@
                     <span class="pub-venue">arXiv preprint.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2408.09085" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
-                      <a href="https://github.com/weihao1115/mm-sam" target="_blank"><i class="fab fa-github"></i> Code <span class="github-stats" data-repo="weihao1115/mm-sam">★ ...</span></a>
+                      <a href="https://xiaoaoran.github.io/projects/MM-SAM" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+                      <a href="https://github.com/weihao1115/mm-sam" target="_blank"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/collections/weihao1115/mm-sam" target="_blank" rel="noopener"><i class="fas fa-cube"></i> Models</a>
                     </div>
                   </div>
                 </li>
@@ -1647,6 +1697,8 @@
                     <span class="pub-venue">In The Conference on Neural Information Processing Systems (NeurIPS 2026).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2605.11633" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/Junjue-Wang/DORA" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/Kingdrone-Junjue/DORA" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
                 </li>
@@ -1663,6 +1715,10 @@
                     <span class="pub-venue">In The Conference on Neural Information Processing Systems (NeurIPS 2026).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2609.04298" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://harbor-index.org/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+                      <a href="https://github.com/harbor-framework/harbor-index" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://github.com/harbor-framework/adapters" target="_blank" rel="noopener"><i class="fab fa-github"></i> Adapters</a>
+                      <a href="https://hub.harborframework.com/orgs/harbor-index/datasets/harbor-index-1.0" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
                   <details class="pub-use">
@@ -1723,6 +1779,7 @@
                     <span class="pub-venue">In The Forty-Third International Conference on Machine Learning (ICML 2026).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2605.02937" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://smiles724.github.io/r1/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
                     </div>
                   </div>
                 </li>
@@ -1785,6 +1842,7 @@
                     <span class="pub-venue">In The 64th Annual Meeting of the Association for Computational Linguistics (ACL 2026 Findings).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2604.17632" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/paddler2022/Code-Switching-Information-Retrieval" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
                       <a href="https://huggingface.co/collections/UTokyo-Yokoya-Lab/cs-mteb" target="_blank"><i class="fas fa-database"></i> CS-MTEB</a>
                       <a href="https://huggingface.co/collections/UTokyo-Yokoya-Lab/csr-l" target="_blank"><i class="fas fa-database"></i> CSR-L</a>
                     </div>
@@ -1819,6 +1877,9 @@
                     <span class="pub-venue">In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2602.19063" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/liuQuan98/PoseAlign3D" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://drive.google.com/drive/folders/1g3ExoHlHh8fS-X_XJ1duEiCxfdiBC5sw" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
+                      <a href="https://huggingface.co/FL4ST/models?search=posealign" target="_blank" rel="noopener"><i class="fas fa-cube"></i> Models</a>
                     </div>
                   </div>
                 </li>
@@ -1836,7 +1897,8 @@
                     <span class="pub-venue">In The Fourteenth International Conference on Learning Representations (ICLR 2026).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2509.25454" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
-                      <a href="https://huggingface.co/fangwu97/DeepSearch-1.5B" target="_blank"><i class="fas fa-cube"></i> Model <span class="hf-stats" data-model="fangwu97/DeepSearch-1.5B"><i class="fas fa-download"></i> ...</span></a>
+                      <a href="https://github.com/smiles724/DeepSearch" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/fangwu97/DeepSearch-1.5B" target="_blank"><i class="fas fa-cube"></i> Model</a>
                     </div>
                   </div>
                 </li>
@@ -1855,7 +1917,7 @@
                     <span class="pub-venue">In The Fourteenth International Conference on Learning Representations (ICLR 2026).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2509.23102" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
-                      <a href="https://github.com/smiles724/MNPO" target="_blank"><i class="fab fa-github"></i> Code <span class="github-stats" data-repo="smiles724/MNPO">★ ...</span></a>
+                      <a href="https://github.com/smiles724/MNPO" target="_blank"><i class="fab fa-github"></i> Code</a>
                     </div>
                   </div>
                 </li>
@@ -1872,6 +1934,8 @@
                     <span class="pub-venue">In 2026 IEEE International Conference on Robotics &amp; Automation (ICRA 2026).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2503.07637" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://2j472no.github.io/xNet/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+                      <a href="https://github.com/2J472no/MDE" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
                     </div>
                   </div>
                 </li>
@@ -1904,6 +1968,8 @@
                     <span class="pub-venue">In The 19th Conference of the European Chapter of the Association for Computational Linguistics (EACL 2026) (also in COLM 2025 PragLM Workshop).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2505.18497" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/Huangtubaye233/PragmaticsLLM" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/Huangtubaye233/AltPrag" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
                 </li>
@@ -1920,7 +1986,7 @@
                     <span class="pub-venue">In The 40th Annual AAAI Conference on Artificial Intelligence (AAAI 2026).</span>
                     <div class="pub-links">
                       <a href="https://ojs.aaai.org/index.php/AAAI/article/view/37686" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
-                      <a href="https://github.com/RyuZhihao123/LandCraft_26" target="_blank"><i class="fab fa-github"></i> Code <span class="github-stats" data-repo="RyuZhihao123/LandCraft_26">★ ...</span></a>
+                      <a href="https://github.com/RyuZhihao123/LandCraft_26" target="_blank"><i class="fab fa-github"></i> Code</a>
                     </div>
                   </div>
                 </li>
@@ -1937,7 +2003,8 @@
                     <span class="pub-venue">In The Thirty-ninth Annual Conference on Neural Information Processing Systems (NeurIPS 2025).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2505.21076" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
-                      <a href="https://github.com/weihao1115/dynamicvl" target="_blank"><i class="fab fa-github"></i> Code <span class="github-stats" data-repo="weihao1115/dynamicvl">★ ...</span></a>
+                      <a href="https://github.com/weihao1115/dynamicvl" target="_blank"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/weihao1115/dvl_suite" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
                 </li>
@@ -1954,7 +2021,8 @@
                     <span class="pub-venue">In The Thirty-ninth Annual Conference on Neural Information Processing Systems (NeurIPS 2025).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2505.21089" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
-                      <a href="https://github.com/Junjue-Wang/DisasterM3" target="_blank"><i class="fab fa-github"></i> Code <span class="github-stats" data-repo="Junjue-Wang/DisasterM3">★ ...</span></a>
+                      <a href="https://github.com/Junjue-Wang/DisasterM3" target="_blank"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/Kingdrone-Junjue/DisasterM3" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
                 </li>
@@ -1988,9 +2056,10 @@
                     <span class="pub-venue">In The 2025 Conference on Empirical Methods in Natural Language Processing (EMNLP 2025 Main Conference).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2503.10497" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
-                      <a href="https://huggingface.co/datasets/li-lab/MMLU-ProX" target="_blank"><i class="fas fa-database"></i> Dataset (Full) <span class="hf-stats" data-dataset="li-lab/MMLU-ProX"><i class="fas fa-download"></i> ...</span></a>
-                      <a href="https://huggingface.co/datasets/li-lab/MMLU-ProX-Lite" target="_blank"><i class="fas fa-database"></i> Dataset (Lite) <span class="hf-stats" data-dataset="li-lab/MMLU-ProX-Lite"><i class="fas fa-download"></i> ...</span></a>
-                      <a href="https://mmluprox.github.io/" target="_blank"><i class="fas fa-globe"></i> Project</a>
+                      <a href="https://mmluprox.github.io/" target="_blank"><i class="fas fa-globe"></i> Website</a>
+                      <a href="https://github.com/weihao1115/MMLU-ProX" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/li-lab/MMLU-ProX" target="_blank"><i class="fas fa-database"></i> Dataset (Full)</a>
+                      <a href="https://huggingface.co/datasets/li-lab/MMLU-ProX-Lite" target="_blank"><i class="fas fa-database"></i> Dataset (Lite)</a>
                     </div>
                   </div>
                   <details class="pub-use">
@@ -2070,6 +2139,8 @@
                     <span class="pub-venue">In The IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2026).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2512.07276" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/mm1129/Geo3DVQA" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/mt129/Geo3DVQA" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
                 </li>
@@ -2086,6 +2157,9 @@
                     <span class="pub-venue">In IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2025)</span>
                     <div class="pub-links">
                       <a href="https://ieeexplore.ieee.org/document/11246436/" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://2j472no.github.io/LRDepth/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+                      <a href="https://github.com/2J472no/MDE" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://drive.google.com/drive/folders/1chwRjjHw_egtt4hIsnoC9dEL_wWUgS5-?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-cube"></i> Model</a>
                     </div>
                   </div>
                 </li>
@@ -2103,8 +2177,10 @@
                     <span class="pub-venue">In The Thirty-eight Conference on Neural Information Processing Systems (NeurIPS 2024).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2406.18151" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
-                      <a href="https://huggingface.co/datasets/JTRNEO/SynRS3D" target="_blank"><i class="fas fa-database"></i> Dataset <span class="hf-stats" data-dataset="JTRNEO/SynRS3D"><i class="fas fa-download"></i> ...</span></a>
-                      <a href="https://github.com/JTRNEO/SynRS3D" target="_blank"><i class="fab fa-github"></i> Code <span class="github-stats" data-repo="JTRNEO/SynRS3D">★ ...</span></a>
+                      <a href="https://jtrneo.github.io/SynRS3D/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+                      <a href="https://github.com/JTRNEO/SynRS3D" target="_blank"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/JTRNEO/SynRS3D" target="_blank"><i class="fas fa-database"></i> Dataset</a>
+                      <a href="https://huggingface.co/JTRNEO/RS3DAda" target="_blank" rel="noopener"><i class="fas fa-cube"></i> Model</a>
                     </div>
                   </div>
                 </li>
@@ -2122,7 +2198,9 @@
                     <span class="pub-venue">In European Conference on Computer Vision (ECCV 2024) (pp. 189–206).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2402.03631" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
-                      <a href="https://github.com/weihao1115/cat-sam" target="_blank"><i class="fab fa-github"></i> Code <span class="github-stats" data-repo="weihao1115/cat-sam">★ ...</span></a>
+                      <a href="https://xiaoaoran.github.io/projects/CAT-SAM" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+                      <a href="https://github.com/weihao1115/cat-sam" target="_blank"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://drive.google.com/drive/folders/1oik813aRkFvZh000GI_58TUsu1uW9LSF?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-cube"></i> Model</a>
                     </div>
                   </div>
                 </li>
@@ -2139,7 +2217,8 @@
                     <span class="pub-venue">In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2023) (pp. 9382–9392).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2304.00690" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
-                      <a href="https://github.com/xiaoaoran/SemanticSTF" target="_blank"><i class="fab fa-github"></i> Code <span class="github-stats" data-repo="xiaoaoran/SemanticSTF">★ ...</span></a>
+                      <a href="https://github.com/xiaoaoran/SemanticSTF" target="_blank"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/AR-X/SemanticSTF" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
                 </li>
@@ -2176,6 +2255,8 @@
                     <span class="pub-venue">Nature Health.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2601.02186" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/ruiyang-medinfo/GlobMed" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/collections/ruiyang-medinfo/globmed" target="_blank" rel="noopener"><i class="fas fa-database"></i> Datasets</a>
                     </div>
                   </div>
                 </li>
@@ -2245,6 +2326,8 @@
                     <span class="pub-venue">Nature Communications.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2511.17652" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/HelloWorldLTY/TeamPath" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/Pathstudy" target="_blank" rel="noopener"><i class="fas fa-cube"></i> Models</a>
                     </div>
                   </div>
                 </li>
@@ -2278,6 +2361,7 @@
                     <span class="pub-venue">ISPRS Journal of Photogrammetry and Remote Sensing.</span>
                     <div class="pub-links">
                       <a href="https://ssrn.com/abstract=6802779" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/YZCU/HVOT" target="_blank" rel="noopener"><i class="fab fa-github"></i> Resources</a>
                     </div>
                   </div>
                 </li>
@@ -2311,6 +2395,8 @@
                     <span class="pub-venue">IEEE Geoscience and Remote Sensing Magazine.</span>
                     <div class="pub-links">
                       <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11373906" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://platform-challenges.philab.esa.int/ai-for-earthquake-response" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
+                      <a href="https://platform-challenges.philab.esa.int/ai-for-earthquake-response/data" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
                 </li>
@@ -2343,7 +2429,9 @@
                     <span class="pub-venue">Earth System Science Data (ESSD) (also in ICCV 2025 SEA Workshop, IGARSS 2025).</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2501.06019" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
-                      <a href="https://huggingface.co/datasets/Kullervo/BRIGHT" target="_blank"><i class="fas fa-database"></i> Dataset <span class="hf-stats" data-dataset="Kullervo/BRIGHT"><i class="fas fa-download"></i> ...</span></a>
+                      <a href="https://github.com/ChenHongruixuan/BRIGHT" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/Kullervo/BRIGHT" target="_blank"><i class="fas fa-database"></i> Dataset</a>
+                      <a href="https://zenodo.org/records/15349462" target="_blank" rel="noopener"><i class="fas fa-cube"></i> Models</a>
                     </div>
                   </div>
                 </li>
@@ -2360,6 +2448,7 @@
                     <span class="pub-venue">IEEE Geoscience and Remote Sensing Magazine.</span>
                     <div class="pub-links">
                       <a href="https://arxiv.org/pdf/2410.16602" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/xiaoaoran/awesome-RSFMs" target="_blank" rel="noopener"><i class="fab fa-github"></i> Resources</a>
                     </div>
                   </div>
                 </li>
@@ -2376,6 +2465,7 @@
                     <span class="pub-venue">ISPRS Journal of Photogrammetry and Remote Sensing.</span>
                     <div class="pub-links">
                       <a href="https://www.sciencedirect.com/science/article/abs/pii/S0924271624002879" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://tsgseg.github.io/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
                     </div>
                   </div>
                 </li>
@@ -2723,60 +2813,93 @@
         backToTop.classList.toggle('visible', window.scrollY > 400);
       });
 
-      /* ————————————— GitHub stars ————————————— */
-      async function loadGitHubStars() {
-        const els = document.querySelectorAll('.github-stats[data-repo]');
-        for (const el of els) {
-          const repo = el.getAttribute('data-repo');
-          try {
-            const r = await fetch(`https://img.shields.io/github/stars/${repo}.json`);
-            const d = await r.json();
-            if (d.value && !String(d.value).includes('Unable')) {
-              el.innerHTML = `★ ${d.value}`;
-            } else {
-              try {
-                const gh = await fetch(`https://api.github.com/repos/${repo}`);
-                const gd = await gh.json();
-                el.innerHTML = `★ ${gd.stargazers_count?.toLocaleString() ?? ''}`;
-              } catch { el.innerHTML = '★'; }
+      /* Publication statistics come from the linked repository, dataset or model. */
+      (function () {
+        const requests = new Map();
+        const numbers = new Intl.NumberFormat('en-US');
+        const isCount = n => Number.isSafeInteger(n) && n >= 0;
+
+        function endpoint(link) {
+          const parts = link.pathname.split('/').filter(Boolean);
+          if (link.hostname === 'github.com' && (parts.length === 2 || parts[2] === 'tree')) {
+            return `https://api.github.com/repos/${parts[0]}/${parts[1]}`;
+          }
+          if (link.hostname !== 'huggingface.co') return;
+          // Collections, author profiles and filtered model lists have no single download count.
+          const fields = '?expand=downloadsAllTime&expand=downloads';
+          if (parts.length === 3 && parts[0] === 'datasets') {
+            return `https://huggingface.co/api/${parts.join('/')}${fields}`;
+          }
+          if (parts.length === 2 && !link.search && link.querySelector('.fa-cube')) {
+            return `https://huggingface.co/api/models/${parts.join('/')}${fields}`;
+          }
+        }
+
+        async function readCounts(url) {
+          // Share the limited anonymous GitHub quota across page reloads.
+          const github = url.startsWith('https://api.github.com/');
+          const key = 'wx-stars:' + url;
+          if (github) {
+            try {
+              const cached = JSON.parse(localStorage.getItem(key));
+              if (isCount(cached?.stars) && Date.now() - cached.time < 3600000) return cached;
+            } catch { /* Storage may be unavailable. */ }
+          }
+
+          const response = await fetch(url);
+          if (!response.ok) return;
+          const data = await response.json();
+          if (github && isCount(data.stargazers_count)) {
+            const result = { stars: data.stargazers_count, time: Date.now() };
+            try { localStorage.setItem(key, JSON.stringify(result)); } catch { /* Optional cache. */ }
+            return result;
+          }
+          if (!github && isCount(data.downloadsAllTime)) {
+            return { total: data.downloadsAllTime, monthly: data.downloads };
+          }
+        }
+
+        async function showCounts(link) {
+          const url = endpoint(link);
+          if (!url) return;
+          if (!requests.has(url)) requests.set(url, readCounts(url).catch(() => null));
+          const counts = await requests.get(url);
+          if (!counts) return;
+
+          const stat = document.createElement('span');
+          stat.setAttribute('role', 'img');
+          if (isCount(counts.stars)) {
+            const stars = numbers.format(counts.stars);
+            stat.className = 'github-stats';
+            stat.textContent = `★ ${stars}`;
+            stat.title = `${url.split('/repos/')[1]} · ${stars} GitHub stars`;
+            stat.setAttribute('aria-label', stat.title);
+          } else {
+            const total = numbers.format(counts.total);
+            stat.className = 'hf-stats';
+            const icon = document.createElement('i');
+            icon.className = 'fas fa-download';
+            stat.append(icon, ` ${total} total`);
+            let label = `${total} total downloads`;
+            if (isCount(counts.monthly)) {
+              stat.dataset.monthly = `${numbers.format(counts.monthly)} in the last 30 days`;
+              label += ', ' + stat.dataset.monthly;
             }
-          } catch { el.innerHTML = '★'; }
+            stat.setAttribute('aria-label', label);
+          }
+          link.append(stat);
         }
-      }
 
-      async function loadHFDatasets() {
-        const els = document.querySelectorAll('.hf-stats[data-dataset]');
-        for (const el of els) {
-          const ds = el.getAttribute('data-dataset');
-          try {
-            const r = await fetch(`https://huggingface.co/api/datasets/${ds}?expand=downloadsAllTime`);
-            const d = await r.json();
-            const n = d.downloadsAllTime || d.downloads;
-            const suf = d.downloadsAllTime ? '' : '/mo';
-            el.innerHTML = n ? `<i class="fas fa-download"></i> ${n.toLocaleString()}${suf}` : '<i class="fas fa-download"></i> HF';
-          } catch { el.innerHTML = '<i class="fas fa-download"></i> HF'; }
-        }
-      }
-
-      async function loadHFModels() {
-        const els = document.querySelectorAll('.hf-stats[data-model]');
-        for (const el of els) {
-          const m = el.getAttribute('data-model');
-          try {
-            const r = await fetch(`https://huggingface.co/api/models/${m}?expand=downloadsAllTime`);
-            const d = await r.json();
-            const n = d.downloadsAllTime || d.downloads;
-            const suf = d.downloadsAllTime ? '' : '/mo';
-            el.innerHTML = n ? `<i class="fas fa-download"></i> ${n.toLocaleString()}${suf}` : '<i class="fas fa-download"></i> HF';
-          } catch { el.innerHTML = '<i class="fas fa-download"></i> HF'; }
-        }
-      }
-
-      window.addEventListener('load', () => {
-        loadGitHubStars();
-        loadHFDatasets();
-        loadHFModels();
-      });
+        // Fetch only as publications approach the viewport, including after filter changes.
+        const observer = new IntersectionObserver(entries => {
+          for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            observer.unobserve(entry.target);
+            entry.target.querySelectorAll('a').forEach(showCounts);
+          }
+        }, { rootMargin: '500px 0px' });
+        document.querySelectorAll('.pub-links').forEach(row => observer.observe(row));
+      })();
     </script>
   </body>
 </html>
