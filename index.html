@@ -490,6 +490,8 @@
         overflow: hidden;
         margin-top: 0.1rem;
       }
+      /* A paper with no figure keeps its text in the body column. */
+      .pub-item > .pub-details:first-child { grid-column: 2; }
       .pub-figure:hover, .pub-figure:focus-visible { border-color: var(--accent); }
       .pub-figure img {
         display: block;
@@ -885,6 +887,7 @@
         .pub-details { display: contents; }
         .pub-figure { align-self: center; padding: 0.2rem; }
         .pub-authors, .pub-venue, .pub-links, .pub-use { grid-column: 1 / -1; }
+        .pub-details:first-child > .pub-heading { grid-column: 1 / -1; }
         .pub-authors { margin-top: 0.65rem; }
         .pub-item.featured .pub-badge { margin: 0 0 0.3rem; }
         .pub-links { gap: 0.5rem 0.9rem; }
@@ -1201,24 +1204,6 @@
                 </li>
 
                 <li class="pub-item" data-cats="">
-                  <a class="pub-figure" href="images/papers/behavioral-traits.webp" target="_blank" title="Enlarge figure">
-                    <img loading="lazy" decoding="async" src="images/papers/thumbs/behavioral-traits.webp" width="480" height="356" alt="Six behavioral factors and their associated agent behaviors">
-                  </a>
-                  <div class="pub-details">
-                    <div class="pub-heading">
-                      <span class="pub-title">On the Behavioral Traits of LLM Agents</span>
-                    </div>
-                    <span class="pub-authors">Haokai Zhao, Jie Gao, Yunze Xiao, Xintao Wang, <strong>Weihao Xuan</strong>, Aditya Joshi, Mark Dredze, &amp; Jen-tse Huang</span>
-                    <span class="pub-venue">arXiv preprint.</span>
-                    <div class="pub-links">
-                      <a href="https://arxiv.org/pdf/2609.32776" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
-                      <a href="https://github.com/JoeZhao527/A-B-D" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
-                      <a href="https://huggingface.co/A-B-D" target="_blank" rel="noopener"><i class="fas fa-database"></i> Datasets</a>
-                    </div>
-                  </div>
-                </li>
-
-                <li class="pub-item" data-cats="">
                   <a class="pub-figure" href="images/papers/denmark.webp" target="_blank" title="Enlarge figure">
                     <img loading="lazy" decoding="async" src="images/papers/thumbs/denmark.webp" width="480" height="161" alt="Semantic watermarking during diffusion language model denoising">
                   </a>
@@ -1339,24 +1324,6 @@
                       <a href="https://www.2077ai.com/dataset-pages/kina-homepage.html" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Website</a>
                       <a href="https://github.com/2077AI/KINA" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
                       <a href="https://huggingface.co/datasets/2077AIDataFoundation/KINA" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
-                    </div>
-                  </div>
-                </li>
-
-                <li class="pub-item" data-cats="ai4ai">
-                  <a class="pub-figure" href="images/papers/mixsd.webp" target="_blank" title="Enlarge figure">
-                    <img loading="lazy" decoding="async" src="images/papers/thumbs/mixsd.webp" width="480" height="161" alt="Mixed contextual self-distillation for knowledge injection">
-                  </a>
-                  <div class="pub-details">
-                    <div class="pub-heading">
-                      <span class="pub-title">MixSD: Mixed Contextual Self-Distillation for Knowledge Injection</span>
-                    </div>
-                    <span class="pub-authors">Jiarui Liu, Lechen Zhang, Yongjin Yang, Yinghui He, Yingheng Wang, <strong>Weihao Xuan</strong>, Zhijing Jin, &amp; Mona Diab</span>
-                    <span class="pub-venue">arXiv preprint.</span>
-                    <div class="pub-links">
-                      <a href="https://arxiv.org/pdf/2605.16865" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
-                      <a href="https://github.com/jiarui-liu/MixSD" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
-                      <a href="https://huggingface.co/datasets/Jerry999/MixSD" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
                     </div>
                   </div>
                 </li>
@@ -1575,6 +1542,52 @@
 
               <h3 class="pub-category-title">Conference Papers</h3>
               <ol class="pub-list">
+                <li class="pub-item" data-cats="ai4ai">
+                  <a class="pub-figure" href="images/papers/mixsd.webp" target="_blank" title="Enlarge figure">
+                    <img loading="lazy" decoding="async" src="images/papers/thumbs/mixsd.webp" width="480" height="161" alt="Mixed contextual self-distillation for knowledge injection">
+                  </a>
+                  <div class="pub-details">
+                    <div class="pub-heading">
+                      <span class="pub-title">MixSD: Mixed Contextual Self-Distillation for Knowledge Injection</span>
+                    </div>
+                    <span class="pub-authors">Jiarui Liu, Lechen Zhang, Yongjin Yang, Yinghui He, Yingheng Wang, <strong>Weihao Xuan</strong>, Zhijing Jin, &amp; Mona Diab</span>
+                    <span class="pub-venue">In The Fifteenth International Conference on Learning Representations (ICLR 2027).</span>
+                    <div class="pub-links">
+                      <a href="https://arxiv.org/pdf/2605.16865" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/jiarui-liu/MixSD" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/datasets/Jerry999/MixSD" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="pub-item" data-cats="">
+                  <a class="pub-figure" href="images/papers/behavioral-traits.webp" target="_blank" title="Enlarge figure">
+                    <img loading="lazy" decoding="async" src="images/papers/thumbs/behavioral-traits.webp" width="480" height="356" alt="Six behavioral factors and their associated agent behaviors">
+                  </a>
+                  <div class="pub-details">
+                    <div class="pub-heading">
+                      <span class="pub-title">On the Behavioral Traits of LLM Agents</span>
+                    </div>
+                    <span class="pub-authors">Haokai Zhao, Jie Gao, Yunze Xiao, Xintao Wang, <strong>Weihao Xuan</strong>, Aditya Joshi, Mark Dredze, &amp; Jen-tse Huang</span>
+                    <span class="pub-venue">In The Fifteenth International Conference on Learning Representations (ICLR 2027).</span>
+                    <div class="pub-links">
+                      <a href="https://arxiv.org/pdf/2609.32776" target="_blank"><i class="fas fa-file-pdf"></i> Paper</a>
+                      <a href="https://github.com/JoeZhao527/A-B-D" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                      <a href="https://huggingface.co/A-B-D" target="_blank" rel="noopener"><i class="fas fa-database"></i> Datasets</a>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="pub-item" data-cats="">
+                  <div class="pub-details">
+                    <div class="pub-heading">
+                      <span class="pub-title">CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark</span>
+                    </div>
+                    <span class="pub-authors">Quan Liu, <strong>Weihao Xuan</strong>, Junjue Wang, Naoto Yokoya, Ling Shao, &amp; Shijian Lu</span>
+                    <span class="pub-venue">In The Fifteenth International Conference on Learning Representations (ICLR 2027).</span>
+                  </div>
+                </li>
+
                 <li class="pub-item featured" id="neurips2026-oral" data-cats="science" data-selected>
                   <a class="pub-figure" href="images/papers/dora.webp" target="_blank" title="Enlarge figure">
                     <img loading="lazy" decoding="async" src="images/papers/thumbs/dora.webp" width="480" height="429" alt="Geospatial tasks for disaster assessment, planning and reporting in DORA">
@@ -2501,6 +2514,8 @@
 
     <script type="application/json" id="news-data">
       [
+        ["12/2026", "Three papers accepted to <strong>ICLR 2027</strong>."],
+        ["12/2026", "One paper accepted to <span class='hl2'>npj Digital Medicine</span>."],
         ["11/2026", "One paper accepted to <span class='hl2'>Nature Health</span>."],
         ["10/2026", "One paper accepted to <span class='hl2'>Nature Reviews Computing</span>."],
         ["10/2026", "One paper accepted to <span class='hl2'>Nature Reviews Computing</span>."],
